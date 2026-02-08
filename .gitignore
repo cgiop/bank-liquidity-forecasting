@@ -1,0 +1,18 @@
+# Virtual environment
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Data files (optional – keep raw if you want)
+data/processed/
+# data/raw/   ← comment this if you WANT raw CSV tracked
+
+# OS / editor
+.DS_Store
+.vscode/
+
